@@ -119,6 +119,7 @@ if (!function_exists('onoff_builder_official_spa_paths')) {
             '/pricing',
             '/contact',
             '/community',
+            '/privacy',
         );
     }
 }
