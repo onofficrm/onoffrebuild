@@ -141,6 +141,12 @@ const ROUTES = [
       '카카오톡 즉시 상담과 Google Meet 1:1 화상 상담 예약을 이용할 수 있습니다. 홈페이지 제작·운영, 루틴·스텝메일·SNS, 쉬운 수정, AI 기능 개발 문의를 남겨 주세요.',
   },
   {
+    path: '/privacy',
+    title: '개인정보처리방침 | 온오프마케팅 ONOFF Builder',
+    description:
+      '온오프마케팅(onoff.icrm.co.kr)의 개인정보 수집·이용·보관, 광고·분석(Meta·Google), 정보주체 권리 및 개인정보 보호책임자 연락처 안내입니다.',
+  },
+  {
     path: '/community',
     title: '커뮤니티 — 공지 · FAQ · 유튜브 | ONOFF Builder 2.0',
     description:

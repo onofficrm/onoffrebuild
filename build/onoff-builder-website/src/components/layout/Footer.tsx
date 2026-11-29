@@ -117,6 +117,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to="/privacy" className="hover:text-white transition-colors">
+                  개인정보처리방침
+                </Link>
+              </li>
+              <li>
                 <Link to="/contact" className="font-semibold text-blue-400 hover:text-blue-300 transition-colors">
                   상담하기
                 </Link>
