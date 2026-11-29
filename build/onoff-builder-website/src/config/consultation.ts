@@ -22,5 +22,5 @@ export const CONSULTATION_CONFIG: ConsultationConfig = {
   mode: envMode === 'LIVE' ? 'LIVE' : 'PREVIEW',
   endpoint: `${apiOrigin}/proc/inquiry-submit.php`,
   tokenEndpoint: `${apiOrigin}/proc/inquiry-token.php`,
-  privacyPolicyUrl: '/content/privacy',
+  privacyPolicyUrl: '/privacy',
 };

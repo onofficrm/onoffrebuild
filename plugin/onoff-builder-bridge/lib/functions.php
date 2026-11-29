@@ -800,6 +800,7 @@ if (!function_exists('onoff_builder_render_import_page')) {
             '/pricing' => 'pricing/index.html',
             '/contact' => 'contact/index.html',
             '/community' => 'community/index.html',
+            '/privacy' => 'privacy/index.html',
             '/seo-platform' => 'seo-platform/index.html',
             '/home1' => 'home1/index.html',
         );

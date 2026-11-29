@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, type Dispatch, type FormEvent, type SetStateAction } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ExternalLink, MessageCircle, Video } from 'lucide-react';
 import { ContactInterestServices } from '../components/contact/ContactInterestServices';
 import {
@@ -491,7 +491,10 @@ function CardForm(props: {
             className="mt-1 h-4 w-4 rounded border-slate-300"
           />
           <span>
-            개인정보 수집·이용에 동의합니다. (상담 목적의 연락·일정 조율에만 사용합니다.)
+            <Link to={CONSULTATION_CONFIG.privacyPolicyUrl} className="font-semibold text-blue-600 hover:underline">
+              개인정보처리방침
+            </Link>
+            에 동의합니다. (상담 목적의 연락·일정 조율에만 사용합니다.)
           </span>
         </label>
         {errors.agreed && (

@@ -228,6 +228,16 @@ export const APP_ROUTES: AppRouteSpec[] = [
       '기존 URL 유지 · 홈페이지+기본 운영 도구 정책과 실제 가용성·발송량·외부 API·맞춤 개발 비용 구분 반영',
   },
   {
+    path: '/privacy',
+    canonical: `${SITE_ORIGIN}/privacy`,
+    name: '개인정보처리방침',
+    component: 'PrivacyPolicyPage',
+    category: 'platform',
+    routeStatus: 'active',
+    sitemapIncluded: true,
+    gnuboardIntegrationNote: 'Facebook·메타 광고 및 상담 폼용 공개 개인정보처리방침',
+  },
+  {
     path: '/community',
     canonical: `${SITE_ORIGIN}/community`,
     name: '커뮤니티',
